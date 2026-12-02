@@ -313,13 +313,11 @@
 	  \end{tabular}
 	 \end{minipage} \vspace{4ex}
 	 \begin{minipage}{0.42\textwidth}
-	  \begin{alertblock}{Vzorec $(a+b)(a-b)$ v \C}
-	  Všimněme si, že tyto úlohy jsou si podobné. Je vhodné mít proto v paměti následující zkratku: $$z\overline{z}=(a+bi)(a-bi)=a^2+b^2$$ 
-	  \end{alertblock}
+	  \nblock{Vzorec $a^2-b^2$ v \C}{
+	  Všimněme si, že tyto úlohy jsou si podobné. Je vhodné mít proto v paměti následující zkratku: $$z\overline{z}=(a+bi)(a-bi)=a^2+b^2$$ }
 	 \end{minipage}
-	 \begin{alertblock}{Zajímavé vztahy}
-	 Platí následující rovnosti: $$|z|=\sqrt{z\overline{z}}=\sqrt{a^2+b^2}$$
-	 \end{alertblock}
+	 \nblock{Zajímavé vztahy}{
+	 Platí následující rovnosti: $$|z|=\sqrt{z\overline{z}}=\sqrt{a^2+b^2}$$}
 	\end{frame}
 	
 	\begin{frame}{Geometrie sčítání a násobení}
@@ -333,7 +331,7 @@
      \draw[->, thick, red] (2,0.2) -- (5,0.2) node[midway, above] {$3$};
 	 \end{tikzpicture} \\[2ex]
 	 \begin{minipage}{0.48\textwidth}
-	 	si lze představit i sčítání v \C \ ($1+2i+3+i$): \\
+	 	si lze představit i sčítání v \C \ ($3+i+1+2i$): \\
 	  \begin{tikzpicture}[>=stealth, scale=1.2]
 	   \draw[step=0.5,gray!30] (-0.5,-0.5) grid (2.5,2);
        \draw[->] (-0.5,0) -- (2.2,0) node[right] {$\Re$};
@@ -345,7 +343,7 @@
       \end{tikzpicture}
 	 \end{minipage} \vspace{0.8cm} \hspace{1cm}
 	 	 \begin{minipage}{0.4\textwidth}
-	 	 i odčítání v \C \ ($1+2i-(3+2i)$): \\
+	 	 i odčítání v \C \ ($3+2i-(1+2i)$): \\
 	  \begin{tikzpicture}[>=stealth, scale=1.2]
 	   \draw[step=0.5,gray!30] (-0.5,-0.5) grid (2.5,2);
        \draw[->] (-0.5,0) -- (2.2,0) node[right] {$\Re$};
@@ -518,11 +516,13 @@
 	\end{frame}		
 	
 	\begin{frame}[label=C3]{Cvičení - převod na goniometrický tvar}
-	 \begin{tabular}{cccc}
-	 $1-i$ & $-5+5i$ & $3\sqrt{2}+3i\sqrt{2}$ & $\pi i$ \\ [2ex]
-	 $-\dfrac{\sqrt{2}}{2}-\dfrac{\sqrt{2}}{2}i$ & $2-2i$ & $-1+i\sqrt{3}$ & $2\sqrt{3}+2i$ \\[2ex]
-	 \reseni{Ř3}
+	 \begin{tabular}{C{4cm} C{4cm} C{4cm}}
+	 $1-i$ & $-5+5i$ & $3\sqrt{2}+3i\sqrt{2}$ \\ [2ex]
+	 $-\dfrac{\sqrt{2}}{2}-\dfrac{\sqrt{2}}{2}i$ & $2-2i$ & $-1+i\sqrt{3}$  \\[2ex]
+	 $2\sqrt{3}+2i$ & $-3\sqrt{2}-3i\sqrt{2}$ & $67$ \\[2ex]
+	 $\pi i$ & & 
 	 \end{tabular}
+	 \reseni{Ř3}
 	\end{frame}
 	
 	\begin{frame}{Převod na Algebraický tvar}
@@ -535,7 +535,11 @@
 	\end{frame}
 	
 	\begin{frame}[label=C4]{Cvičení - převod na algebraický tvar}
-	
+	\begin{tabular}{C{6cm} C{6cm}}
+	$4\sqrt{2}(\cos 45^\circ + i \sin 45^\circ)$ & $5\sqrt{3}(\cos 120^\circ + i \sin 120^\circ)$ \\[3ex]
+	$27(\cos 180^\circ + i \sin 180^\circ)$ & $\frac{7}{2}(\cos 210^\circ + i \sin 210^\circ)$ \\[3ex]
+	$7(\cos \frac{\pi}{6} + i \sin \frac{\pi}{6})$ & $2\sqrt{3}(\cos \frac{4\pi}{3}+ i \sin \frac{4\pi}{3})$
+	\end{tabular}
 	\reseni{Ř4}
 	\end{frame}
 	
@@ -560,8 +564,8 @@
 	 $$z^n = (a+bi)^n = |z|^n(\cos n\varphi + i\sin n\varphi)$$
 	 \end{alertblock}
 	 Tento vztah lze snadno odvodit z násobení komplexních čísel v GONIO tvaru - přenechávám jako \textit{bonusovou jedničku} \\[2ex]
-	 Moivreova věta se využívá jak při umocňování tak při řešení specifických rovnic \\[2ex]
-	 Je daleko jednoduší umocnit komplexní číslo v GONIO tvaru (věřte mi...) \\[2ex]
+	 Moivreova věta se využívá jak při umocňování, tak při řešení specifických rovnic \\[2ex]
+	 Je daleko jednoduší umocnit komplexní číslo v GONIO tvaru \\[2ex]
 	\end{frame}
 	
 	\begin{frame}[label=C5]{Cvičení - násobení v GONIO a Moivreova věta}
